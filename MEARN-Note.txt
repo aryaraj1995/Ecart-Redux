@@ -1,0 +1,866 @@
+-------------------------------------------------------------------------------------------------------
+                                    MEARN STACK
+-------------------------------------------------------------------------------------------------------
+
+
+HTML
+-------------
+1. MArkup language
+2. HTML - Display the contants in WEBPAGE
+3. HTML DOCUMENTS - Collection of html Elements  
+    - HTML ELEMENTS:  Starting tag - content - ending tag
+        - Tags : <data>
+        - Starting Tag: <tagName>
+        - Ending Tag: </tagName>
+        eg: <tagName> Content..... </tagName>
+    - Structureof HTML
+        <html>
+            <head>
+                <title></title>
+            </head>
+            <body>
+                contents to be displayes in webpage
+            </body
+        </html>
+4. latest Version of HTMl: 5
+5. Basic Tags : used to display content in webpage
+    - Heading Tag : h1-h6 tags
+    - Paragraph Tag : p tag
+    - Text formatting tag : mark tag, b tag, em tag ( i tag), s tag, sup tag , sub tag
+    - anchor tags : a tag
+    - Break a line in browser : br tag
+    - list : 
+        - Ordered list : ol tag, li tag
+        - Unorderd list : ul tag , li tag
+        - Description List : dl tag, dt tag, , dd tag
+    - Table: table tag, thead tag, tbody, tr tag, td- th tag
+    - IMage: img tags- Attribute -src, alt
+         - Video - video tag
+    - Container Tags:
+        - div tag
+        - section tag
+        - article tag
+    - Form - form tag 
+        - label
+        - input - attribute type - text,password,number,date,file,radio,checkbox,button,range....
+        - textarea
+        - dropdown - select, options
+        - button
+6. Tags can classify according to its display in browser
+    - Block Elements : tag take entire width of browser to display content eg: h1
+    - Inline Elements : tag take only space of content to display in browser
+7. Embed data from a site : iframe
+8. Semantic Tags : Decribes the meaning and purpose of their content to both browsers and developers.
+    - header tag
+    - nav tag
+    - section tag
+    - article tag
+    - aside tag
+    - footer tag
+
+
+CSS - Cascading style Sheet
+---------------------------------
+
+1. used to give style to HTMl Elements
+2. Ways to apply css in HTML Elements
+    - Inline CSS  : Use 'style' attribute
+        - syntax: style = "property:value;"
+    - Internal CSS : use style tag
+        - syntax : <style>
+                        selectors{
+                            property:value;
+                        }
+                   </style>
+    - External CSS : use External file, we have to link css file to html file
+        - syntax: selectors{
+            property:value
+        }
+3. CSS Selectors : used for selecting html elemts to css file.
+    - Tag Name : p,h1,img....
+    - id : # symbol
+    - class : . symbol
+    - Universal selector : *
+    - CSS Combinators
+        - Grouping Selectors - , symbol         : Selects multiple elements to apply the same styles to all of them.
+        - Descendant Selector:  using space     : Selects all descendants (children, grandchildren, etc.) of a specified element.
+        - Child Selector : > symbol             : Selects only the immediate children of a parent element, ignoring deeper nested descendants.
+        - Sibling Selector : use ~              :  selects all elements that are next siblings of a specified element.
+        - immediate Sibling selector - + symbol :is used to select an element that is directly after a specific element.
+4. Box Model :box model is the fundamental concept that treats every HTML element as a rectangular box. 
+              It determines how an element's total size and its relationship to other elements are calculated on a web page.
+
+     - box consists of four parts  : content, padding, borders and margins.
+
+        Content - The content of the box, where text and images appear
+        Padding - Clears an area around the content. The padding is transparent
+        Border - A border that goes around the padding and content
+        Margin - Clears an area outside the border. The margin is transparent
+
+5. CSS Properties:
+    - Float: float Elements in left or right
+    - Position: control position of elements in html
+        - default : static
+        - Fixed
+        - Relative
+        - Absolute
+        - sticky
+    - z-index : setting priority to the elements
+    - Flexbox : used to arrange html elemts in either row/column.
+        - flex-container(parent tag) : parent tag which hold elements that to be arranged as row/ column, apply flex to the parent.
+    - GRID : used to display elements in row and column, where user can fix column width.
+       - Grid-container: display as Grid
+                        eg: display:grid
+            - grid-template-column / row : used to set width of column /row
+                - to repeat the same width: 
+                        grid-template-column: repeat(no.of columns,unit of width)
+            - gap : used to set space between row/column
+        - Grid-items:
+    
+6. Pseudo Class : A CSS pseudo-class is a keyword that can be added to a selector, to define a style for a special state of an element.
+    Syntax: selector:pseudo-class-name {
+                    CSS properties
+                    }
+7. Linear Gradient : A linear gradient defines a color transition that goes in a straight line, it can go down, up, to left, to right, or diagonally.  A linear gradient requires at least two color stops. Color stops are the colors you want to render smooth transitions among. You can also set a starting point and a direction (or an angle) along with the gradient effect.
+
+   Syntax: background-image: linear-gradient(direction, color-stop1, color-stop2, ...);
+
+8. CSS Animations: When you specify CSS styles inside the @keyframes rule, the animation will gradually change from the current style to the new style at certain times. An animation lets an element gradually change from one style to another.
+    - Animation libraries:
+        - animate : Only when page loads:  https://animate.style/
+        - AOS animation: scrolling animation: https://michalsnik.github.io/aos/
+        - Locomotive scroll :
+9. Media Queries:  used to design Responsive websites.
+    - media quries can be used to check many thinks, such as:
+        - width and height of the viewport
+        - orientation of the viewport(landscape/ portrait)
+        - resolutions.
+    -  Use @media keyword
+    - syntax:       @media [not] media-type and (media-feature: value) and (media-feature: value) {
+                            /* CSS rules to apply */
+                            }
+    -Screen brakepoints: 
+        - 480px - sm, 760px - md, 992px-lg, 1200px - xl
+
+
+
+ Web Hosting....
+ ------------------------
+ 1. Netlify
+ 2. Github pages
+ 3. Vercel
+
+
+  --------------------------------------------
+            BOOTSTRAP- CSS FRAMEWORK
+ ---------------------------------------------
+  1. Used Build fast , reponsive web pages.
+  2. Predefined class of style, 
+        - common bootstrap class
+            - container : gived margin at left and right
+            - container-fluid : give only few margin at left and right
+            - border : gived border
+            - color: success/ danger /warning/ primary/ info /dark / light / secondary
+            - margin: m/mt/mb/ms/me - 1/2/3/4/5
+            - text-center : data alligned to center
+            - padding : p/pt/pb/ps/pe - 1/2/3/4/5
+            - bg-color : background color
+            - text-color
+            - img-fluid
+            - img-thumbnail: gives border to image
+            - width: w-25/50/75/100
+            - fs- 1/2/3/4/5
+            - fw-bold/bolder
+            - btn/ btn-color
+            - d-flex : display flex
+            - justify-content-between 
+            - input - form-control
+            - rounded- border-radius
+            - Grid : The Bootstrap grid system is a powerful tool for building responsive web layouts.
+                     It's based on a 12-column structure, allowing you to easily arrange and size your content
+                - row : maximum divided into 12 equal parts.
+                - col
+    -------------------------------------
+          Tailwind CSS
+    ---------------------------------------
+         - CSS Framework
+
+    -------------------------------------
+            Figma
+    ---------------------------------------
+        - Designing Tool
+
+
+
+    -------------------------------------
+          JAVASCRIPT
+    ---------------------------------------
+    1. Node.js :  is a free, open-source, cross-platform JavaScript runtime environment that lets developers create 
+       servers, web apps, command line tools and scripts.
+    2. Basic Concepts in JS : 
+        - Displaying Contents : console.log(content) method.
+        - Data Types: typeof
+            - numbers
+            - String: Contents inside a single/double quotes.
+            - Boolean 
+            - undefined
+            - Object
+        - Joining Different types of data in JS
+            - using Commas
+            - Concantenation - use + symbol, which will convert all content into string, if either one data is string.
+            - Template Literals : combine Different types of data within a backtick symbol., it uses ${variable_name} to display variables.
+
+        - Variable: used to store data
+
+        - Identifiers :  Set of rules which defines what name should assign to a variable. 
+                         identifiers are names used to identify variables, functions, objects, classes, and properties. 
+
+        - Creation of variables : In 3 Different Ways   
+
+            - using var keyword :  syntax: var variableName/var variable_name
+            - using const keyword : syntax: const variableName = value
+            - using let keyword : syntax : let variableName = value
+
+    3. Hoisting : Moving a variable declaration to the top of the code.
+
+        - Difference between var let and const
+
+           var                                   const                               let
+         -------------------------------------------------------------------------------------------------------------------    
+         1. use var keyword                  use const keyword                       use let keyword
+         2. can reassign its value           cannot reassign value                   can reassign its value
+         3. Global Scope                     Block Scope                             Block Scope
+         4. Hoisting with initial value      Hoisting without initial value          Hoisting without initial value
+
+    4.  Operators in JS
+            - Assignment Operator : =
+            - Arithemetic Operators : + - * / % **
+            - Relational Operators : > >= < <= == === != , return boolean
+            - Logical operators : && || ! return boolean
+                        &&                    ||                    !
+            --------------------------------------------------------------------------
+                T && T = T                 T || T = T               !T = F
+                T && F = F                 T || F = T               !F = T
+                F && T = F                 F || T = T
+                F && F = F                 F || F = F
+
+            - Increment / Decrement Operators :  ++, -- , preincrement/postincrement, predecrement/postdecrement
+            - Short hand operators : += -= *=
+            - Ternary Operator :  condition ? statement execute when condition true : statement execute condition false
+                               :  The ternary operator is a short way to write an if-else condition in one line.
+            - Truthy Operator : condition && when condition true
+                              :  A concept describing any value that is considered true when evaluated in a Boolean context
+            - Spread operator: used to expand iterating variable into a single array,  ...
+            - Rest operator: symbol ..., used to group more than one data mainly in function arguments. output is an array.
+
+    5.  Decision making / Conditional statements:
+           1 - If statement : syntax - 
+               if(condition) {
+                   when condition true
+                }
+           2 - if-else statement : syntax -
+                if(condition){
+                    when condition becomes true
+                    }
+                 else{
+                       when condition false
+                       }
+           3 - else if ladders- 
+           4 - Switch statements : syntax-  switch(data to valuate){
+                                                case 1 answer : statement
+                                                break;
+                                                case 2 answer : statement
+                                                break;
+                                                .
+                                                .
+                                                default : statement
+                                            }
+
+    6.  Looping statements : Looping statements are used to execute a block of code multiple times until a condition becomes false.
+
+                - Types of looping statements: for, while, do--while,.......
+
+                       1 - for loop: syntax: for (initialization; condition; change the value of variable) {
+                                                // code block that is to be executed multiple times.
+                                                 }
+                                - break statement : used to break from a loop
+                                - continue statement: used to skip for a certain values in a loop
+                       2 - while loop:  syntax: 
+                                            1. Initialize a variable 
+                                            2. while (condition using variable) {
+                                                    // code block
+                                            3.       Change the value of variable.
+                                                    }
+                       3 - Nested Loops : A Loop inside another loop
+                            - outerloop{
+                                innerloop{
+                                    //innerloop completes first execution.
+                                }
+                            }
+
+    7.  Functions : Used to perform a specific task, Hoisting is possible for normal functions.
+    
+            - Function Definition: define task to be perform.
+
+                syntax: function function_Name(arg1,arg2,arg3....){
+                    function body where we can define task to be perform using arguments given to the function.
+                }
+
+            - Function Call: used to execute function in JS
+
+                - syntax: function_Name(para1,para2.....)
+
+            - return statement : used to return the execution from definition to function call along with value from its definition,
+                                 return must define at the end of a function definition.
+
+            - Types of functions:
+
+                1- Predefined Functions:  eg: console.log(content),Number(content)
+                2- Arrow functions : used as an alternative for a normal function definition.
+                    syntax: var/const/let function_Name = (arg1,arg2,......) =>
+                    {define function body to perform any task}
+                3 - Callback function : A function definition inside another function call
+                    - syntax: function_Name(()=>{function body})
+                4- Anonymous / Nameless functions :  They are self executing functions.
+                5- Recursive/Repeating function : used to  perform a task repeatedly, calling a function inside its own definition.
+                    - Syntax: function function_Name(...... function_Name())
+                6- Nested functions: Defining a function inside another function definition.
+                - Closure property: In nested functions child function can access its parent data
+
+    8.  Array: Used to store multiple valued in a single variable
+
+                - type of array is Object
+                - length: used to find total items in an array
+                - index: used to access items stored in an array it starts from 0.
+                - to access array items one by one using: normal for loop, for of loop, for in loop
+                - Algorithm Efficiency : Depens on execution times
+                    - Linear Search
+                    - Binary Search : Efficient
+
+                - Methods: array_name.method()
+
+                   1 - push() : Insert data at the end of an array
+                   2 - unshift() : Insert data at the starting of an array
+                   3- pop() : Remove data at the end of an array
+                   4 - shift() : Remove data at the beginning of an array
+                   5 - sort(callbackfun) : sort items in an array , in ascending or decending order. Call back should have minimum of
+                       2 arguments.
+                   6 - forEach(callbackfun) : similar to for of loop
+                   7 - filter(callbackfun) : used to get items which satisfy a condition.
+                   8 - find(callbackfun): used to get a single item which satisfy the condition, return the element of an array thet meet the
+                       condition specified in a callback function.
+                   9 - map(callbackfun): used to apply some mapping function to each item of given array and return a new array with its result.
+                   10 - reduce(callbackfun) : used to reduce the array into highest/lowest/total sum, apply reduce function to 
+                        each item in the given array.
+                   11 - reduceRight(callbackfun) : rused to reduce an array into highest/lowest, apply reduceRight function to each
+                        item in the given array to get first value that satisfy.
+                   12- some(callbackfun): return a boolean based on the condition given in callback, if any item in array satisfy
+                        the condition, some method returns true
+                   13 - every(callbackfun): return a boolean based on the condition given in callback, if all items in array satisfy
+                        the condition, every method returns true
+                   14 - includes(value) : Return boolean based on the value in array or not.
+                   15  - indexof(value) : return index of item, return -1 if item is not present.
+                   16 - splice(startindex, deletecount) : used to remove an item randomly from array.
+                   17 - flat(depth): to covert any dimention array to one dimension  , if depth is infinity then it coverts any dimention
+                         array to one dimention.
+                   18 - slice() method is used to extract a portion of an array or a string and return it as a new object.      
+                    
+    9.  String: is a collection of charecters
+            - Methods:
+                - subString(start index, end index)
+                - slice(start index, end index)
+                - toLowerCase()
+                - toUpperCase()
+                - split(brake charecter)
+                - startsWith(charecter)
+                - endsWith(charecter)
+                - includes(charecter)
+
+    10. Exception handling/ Runtime error handling:  used to resolve run time errors in code so that code will be run smoothly without interrruption.
+
+            - Using try-catch block
+              - syntax: try{
+                statements that leads to errors
+              }catch(error){
+                handle error without interrruption in code execution.
+              } 
+              finally{
+                Works whether the true/ false statements.
+              }
+
+    11. Object:  used to store multiple values in a single variable, Here values will be store like key-value pairs. 
+                 It improves readability of the value/code.
+
+            - to create object {key:value, key:value.......}
+            - Type of object - Object
+            - To access values from an object we have to use its key, it can be done in 2 ways.
+                - Using Bracket Notation: object-name['key']
+                - Using Dot Notation : Object-name.key
+            - To insert value to an object : using key- value pairs
+                - object-name['key']= value
+                - object-name.key = value
+            - To update value to an object: using key-value pairs
+                - object-name['existing-key'] = updated-value
+                - object-name.existing-key = updated-value
+            - Check a key is in object or not : return boolean
+                - use in operator : 'key' in object-name
+                - using hasOwnProperty method : object-name.hasOwnProperty(key)
+            - To get all keys from an object : Object.keys(object-name)
+            - To get all values from an object : Object.values(object-name)
+
+    12. Object oriented programming (OOPS): 
+            - Key Parts of OOPS  
+                - Class: Blueprint of object
+                - Objects: real world entity
+                - Reference: used to refer class of object. 'this' keyword
+            - Class : Use class keyword as prefix, and can store only its properties and methods.
+                - constructor : is method used to initially assign values to class property.
+
+            - Features:
+                1- Inheritance:
+                    - Classical Inheritance: Using keyword "extends"
+                    - Prototype Inheritance: using keyword "__proto__"
+                2- Polymorphism: allows the same method name to perform different behaviours
+                3- Abstraction: means hiding implementation details and showing only essential Features to the user.
+                4- Encapsulation : wrapping data like( variables) and methods(functions) into a single unit (class) and restricting
+                   direct access to the data.
+                   Encapsulation is the bundling of data and methods into a single unit and restricting direct 
+                   access to data using controlled interfaces.
+
+    13. Key Features of ES6 / ECMAScript2015
+            - let & const (Block scope)
+            - Arrow function: ()=>{}
+            - Template Literals : `content${variable}`
+            - Destructuring: Both array and object can destructure
+            - spread adn REst operators (...)
+            - Class: Innheritance
+            - Modules (Export & Import)
+            - for..of loop
+            - Set
+
+    14. JavaScript in Webpages
+    
+            - Used to provide behaviour( actions triggered user inputs) to HTML elements
+            - To create Dynamic webpages / websites
+
+            - DOM ( Document Object Model): The Dom is a programming interface that represents an HTML document as a tree structure, 
+                   where each element is an object. It allows JAVASCRIPT to access, modify,add, delete HTML elemets,
+                    attributes and styles  dynamically.
+
+            - How to use JS in HTML Document
+                - Internal JavaScript : using script tag we can define js code in html
+                - External Javascript : define js code in External js file and link it using script tag and src attribute. 
+
+            - How to Access HTML elements in JS using DOCUMENTS
+                - using HTML tags: document.getElementByTagName("tag")
+                - using id : document.getElementById("id")/id
+                - using class : document.getElementByClassName("class")
+                - document.querySelector("#id")
+                - document.querySelectorAll("#id/.class/tag")
+
+            - HTML Events :  They are actions or occurances that happen in the browser, which JavaScript can responsd to.
+                - Common HTML events:
+                    - Mouse Events : onclick,ondblclick, onmouseover,onmouseout,..........
+                    - Keyboard Events : onkeydown,onkeyup
+                    - Form Events : onsubmit, onchange, onfocus, onblur,oninput
+                    - Window/Document Events: onload, onresize,onscroll,onunload 
+
+            - Event Handling Methods : We can define JS function to handle events, and call the function when events occur in HTML Elements
+
+            - To access / update content of a html tag 
+
+                - innerHTML property
+                - innerText 
+
+            - Browser storage allows webpages / webapplications to store data on the user's browser.
+                - Local Storage:  Stored as key-value pairs, both key-value should be string. Persistent (data remains after browser close),,
+                 storage limit: ~5-10MB
+                - Session Storage : Key-value pair, Data is cleared when tab is closed. , Storage limit ~5MB
+                    - To insert Data : setItem("key","value")
+                    - To get data : getItem("key")
+                    - To remove data :removeItem("key")
+                    - To clear all data : clear()
+                    - To convert any type to string : JSON.stringify(data)
+                    - To parse string data to its orginal format : JSON.parse(data)
+
+                - Cookies: Small key-value data , Can be session based or persist. MAX-size : ~4MB
+                - IndexedDB : NoSQL database in browser, stores large structured data
+                - Cache Storage : Used with service workers. Stores network responses. 
+
+   15.  Handling Different Functions in Javascript: Single Threaded Programming Language because JS has only one call stack to execute functions.
+
+                1. Syncronous Functions: Executes line by line, each step blocks the next one until its completes.
+                    - Blocking execution
+                    - Runs in sequence
+                    - Next statement waits for the current one to finish
+                    - To execute these functions in JS engine uses the call stack
+                    - eg: Array methods, string operations , localstorage access......
+
+                2. Asyncronous Functions:  Allows code to run without blocking the main thread. 
+                 
+                    - They are essential for handling time-consuming tasks like API call, file loading, timers and DB operations.
+                    -  Non blocking execution.
+                    - eg: Fetching data form a server, Reading files, timers, DB operations.
+
+                --- Ways to handle Asyncronous functions---
+
+                        - Callbacks: A function passed as an argument to another function. Nesting  of callback functions leads to callback hell,
+                         hard to read and maintain.
+
+                        - Promise: Represents a value that may be available now, later or never.
+                            - Promise 3 states; pending / fullfilled/rejected
+                            - Promise is a predefined class, First we need to create an object for the class.
+                            - To resolve fullfilled case use .then method of Promise
+                            - To Resolve rejected case use .catch method of Promise
+
+                        - Async-Await keywords : used to handle Asyncronous operations in a clean and readable way(Build on promise)
+                            - async keyword : Declares an Asyncronous function, Always return a promise.
+                            - await keyword : Pauses the execution until a promise resolves, Can be used only inside async functions, 
+                              use try-catch block for reject case of promise.
+
+
+   16.  Data structure: Effecient way to store data in computer memory
+
+                - Stack - Last in - First out
+                - Queue 
+                - Linked List
+                - Binary tree
+                - Heap
+                - Hash Table
+                
+            - JavaScript Execution model in browser
+                - Javascript is a sing;le threaded, code will run in single main thread.
+                - One task executed at a time.
+                - It uses a Call stack to manage its execution.
+                - Call Stack : used to keep track of function execution
+
+                - WEB API(Browser API) : eg: setTimeout, fetch, DOM events, addEventListner
+                    - Callback/ MacroTask Queue : used to hold timer functions and DOM events.
+                    - Micro task Queue: PRIORITY queue used to hold api functions( fetching data). IT executes before regular callbacks.
+                - Event Loop : continously check call stack is empty or not?
+                    - If yes ==> Take task from Micro task queue
+                    - Else -> take task from callback queue.
+                - Execution Flow : Sync Code --> Micro Tasks --> Macro Tasks --> Rendering
+
+            - URL( Uniform Resorce Locator) :  A URL is the complete address of a resource on the internet. 
+               It tells the browser where a resource is and how to access it.
+
+                - eg: https://www.example.com/user?query=1
+
+                    - https : Protocol- how data is transferred.
+                    - www.example.com - Domain Name - server address
+                    - user:  Path (resource locator)
+                    - :334 : PORT number(optional)
+                    - ?query=1 : Query parameter - send extra data 
+
+            - HTTP(HyperText Transfer Protocol) : used to transfer data between a client(browser /app) and a server on web.
+                - How HTTP works ( Simple flow)
+                    Client --HTTP Request--> server
+                    Client <--HtTTP Response--  server 
+                - HTTP Request Structure
+
+                    - Method (GET,POST,PUT,DELETE)
+                    - URL
+                    - Headers (metadata-optional)
+                    - Body (data - optional)
+
+                - HTTP Response Structure   
+                    - Status Codes 
+                        - 1XX : informations
+                        - 2XX : Success (200 OK, 201 Created)
+                        - 3XX : Redirections
+                        - 4XX : Client Error (400 Bad request, 401 Unauthorized, 404 Not Found)
+                        - 5XX : Server Errors ( 500 Internal Server Error)
+                    - Headers
+                    - Body
+
+            - JSON(Javascript Object Notation) : used to store exchange data between a client and a server, especially in REST API.
+
+                - Key rules : {"key" :Object}
+                    - Data is in key-value pairs
+                    - keys much be in Double quotes
+                    - Values can be : String, number, boolean, array, object or null....
+                    - No functions or comments allowed.
+
+            - API (application programming Interface) : Used to communicate different appplications connected in a network.
+
+                - Common API Types: Based on communications.
+
+                    - REST API (Representational State Transfer API) - Uses HTTP methods(GET,POST,PUT,DELETE), 
+                        uses client-server - Frontend and backend are seperate.
+                    - REST API Structure: https://www.example.com/resources 
+                    - SOAP API (Simple Object Access Protocol): XML -based, Strict Standard.
+                    - GrapgQL API : client request only needed data.
+                    - WebSockets API : real-time communication. 
+
+            - API call in JS ( Methods to call API)
+
+                1. using XMLHTTPRequest (XHR) : This allows a webpage to communicate with a server without reloading the page. 
+                   It works Asyncronously by default.
+
+                    - XHR work flow :
+                    
+                        1. Create XHR object
+                        2. Open/ Create the Request - use open(httpRequest,url) method
+                        3. Send the Request : use send() method
+                        4. Track request State : use readyState Property, its values varies from 1 to 4. if readyState become 4 
+                                 the clinet recives the response. Check its "status" property is in 2XX series then client receives successfull message.
+                                  Track the value change using event " onreadystatechange"
+                         - The success response is in the "responseText" property of XHR.
+                2. using FETCH method:The Fetch API is the current standard for making network requests in modern browsers. It is promise-based, 
+                                      making it easier to handle asynchronous data than older methods
+                 fetch(url,{method:"httpmethod",body:{..}})
+
+
+    ----------------------------------
+     REACT
+    ----------------------------------        
+ 1. React is a free javascript library used to build fast,interactive user interfaces,especially single page application.
+
+ 2. A library is a collection of tools/functions that helps you to do one specific job, and you control how and where to use it.
+ 3. A single-page application(SPA) is a web application that load only one HTML page / and then updates content dynamically 
+    without reloading the entire page.
+                                                                                            
+ 4. Developement and maintained  by Meta(facebook)
+   -component based architecture
+   -Declarative UI (you describe what the UI should look like)
+   -used virtual DOM for high performance.
+ 5- Declarative UI: you describes what the UI should like and react takes care of how to update its whwn data change.
+ 6. Key concepts of react
+    -Components : Reusable UI building Blocks, all components arranged in a tree Structure,root component name is App component.
+    All components are standlone components.
+    JSX : HTML like syntax inside js.used to design component
+ 7.JSX : JavaScript XML used to write html like code in js 
+  -Rules in JSX
+       -Every JSX code should be inside a single tag, it can be either any container tags(div,section,main)
+         or react fragment (<>...</>)nameless tag
+       -Every JSX elements should have closing tags.(<tag>..</tag> selfclosing tag (</tag>) )
+       -JSX uses camel case(camelCase) for tag name and its attributes
+       -Attribute like 'for' & 'class' should used in jsx like "htmlfor" & "className"
+
+ 8. React project Creation  : using vite
+             Requirments : node & npm
+              command : npm create vite@latest
+              create project :
+              Run project    :npm run dev   
+ 9. Files & folder structure :
+    - vite.config.js :vite configruation file for react application
+    - packege.json : project configruation file of nmp
+    - packege-lock.json : version description of dependebt packeges of projects.
+    - index.html :
+    - eslint.config.js :
+    - gitignore :
+    -node Modules :
+    - to create : npm install
+    -public : stores files that are served directly to the browser without being processed by JS or bundlers.
+    - src folder : Logics of projects
+      -assets : used to store media files of project
+      -main.js :used to rende react root component intp DOM
+      -index.css : used to give globel styling to react app
+      -App.jsx : root component file
+ 10. Strict Mode in react : help you find problems in your application early, before they cause bugs in production
+ 11. createroot : is used to create root react component to display in browser DOM
+ 
+ 12. Virtual DOM : memmory reprasentation of real DOM , make UI updates fast and efficient.
+    -virtual DOM works :
+       1- Initial render :React create a virtual DOM tree from components.
+       2. State/ Data Change : A new virtual DOM tree Created.
+       3. Diffing (Reconilation) : React compare the old vs new DOM
+       4. Effecient update : only change the nodes are updated in the real DOM
+ 13. Styling react components
+     1.inline styling :by providind as js object,where key and values should be in camelCase
+     2.extrnal styling :Import css file in component and follow
+     3.style using css module files :to create css module files using extension as module.css
+
+ 14. Components : building block of react application ,Reusable piece of code and used to build UI
+     
+    -create a js/jsx file  with filename starts with capital letter
+    -create components 2 types :
+
+    1-using class :using JS class, create class it has to inherit from react component class,it returns jsx code from its 
+      'render' method, class should exported
+         -using props property of react component class     
+         -statefull Components
+         Life cycle :Mounting => Updating =>UnMounting
+
+    2-using function :used pure JS functions , create function name same as file name ,and export the function.
+     function must return jsx code
+        -JS Pure function : Alwayas return the same output for the same inputs,Does not change anything outside the function
+        -stateless components
+
+        -Life cycle phase of component:
+             -Mounting Phase : component is created & added to DOM
+             in mountin phase predefind methods
+                1-constructor() : Initialize state in the (class)
+                2-render() : return jsx
+                3-componentsDidMount() : runs after first render.
+              -Updating ( component rerenders due to changes)
+                  again call -render()  : re-render UI 
+                  -componentDidUpdate() :Run after updates
+            -UnMounting Phase : (component removed from DOM)
+                -componentWillUnmount()  : Cleanup
+
+  15. Data sharing between Components
+     Using props -Parent to child data sharing ,props (short for properties) are read-only input passed from a parent component to a child
+     component in react props is an object.
+     
+ 16. Event handling in react
+       -Binding function without arguments        : to call function use its name only and no need of paranthesis
+       -Binding function with arguments           : to call the function use arrow function body.
+       -Binding function with arguments as events : to call the function use arrow function argument will give you the "events"
+        and it can be passed to its function body to call function with paranthesis and arguments as same event
+ 
+ 17. State : Used to store data in components whenever state changes, it render UI automatically.
+       -State is an object, state is mutable,updated using a setter function (setState())/ updated directly to virtual DOM
+
+ 18. Hooks : predefined function used to provide react component Features to functional component.
+             -All hook name start with 'use' keyword
+      -Rules to call hooks in functional component
+
+         1. call hooks only at the top level
+         2. call hooks only inside react function
+         3. hooks cannot be call inside loops,conditional or neasted functions.
+
+      -commonly used React Hooks 
+      ------------------------------  
+
+        1-useState : used to manage component state. return 2 arguments first is state value and second is function to update state.
+             state can store any type of data.
+          syntax : const [stateName , state updating function name] = useState(initial-value)
+
+        2-useEffect : used to provide side effects to component, which handle lifecycle events (mount,update,unmount)
+                     sideeffect 
+             -syntax : useEffect(callbackfun,dependency)
+
+               -callbackfun :inorder to provide/define side effeccts
+               -dependency :optional .it desides when side effects are applies to the component
+                    -it can be of different values 
+
+                    1. No dependancy :side effects will applay to component all the time,it may lead to crash the app.
+                    2. Empty array as dependancy : side effeccts
+                    3. Array with value as state/props/variables as dependancy: side effects will applay
+                       at the time of component creation/loaded to DOM and whenever the Values in dependancy change.
+                       it similar to updating phase.
+        3 useRef hook : access DOM elements or persist values without rerenders
+        4-useMemo hook :memmarize expensive calculations
+        5-useCallback :memorize functions to prevent recreation  
+        6 -custom Hooks :user defind function to perform speccific task it should start 'use' keyword
+
+         steps to create custom hooks
+         1. create js file inorder to define hook, its name should start with 'use'
+         2. Define a function name same as the filename and it should return data
+         3. call hook from component
+                  
+19. conditional Rendering :used to display different UI elements based on a condition,
+       -conditionak rendering in Js with help of conditional statement (if,if-else)
+       -conditional rendering in jsx use only operator like ternaory /truthy operator
+            -Ternary Operator :  condition ? statement execute when condition true : statement execute condition false
+            - Truthy Operator : condition && when condition true
+
+20. List handling in react : Use Map method , should ()
+    -Key : Unique identifire for each elements,React uses keys to identify which item changed, added or removed.
+
+21. Form Handling in react :capturing user input from form feilds and managing it using state.Generally react uses
+    controled component. Generally form is handled by react DOM so to avoid unwanted page reload bu using preventD
+
+    -Controlled component : data inputed are stored in react state, coponent have more control over the input data.
+    -UnControlled component :Input data are directly accessed from React DOM, uses useRef hook for refering the dom element 
+     from a component
+
+22. Set up path/ URL for component in React : "use react-router-dom"
+
+   -install react-router-dom : npm i react-router-dom
+
+   -It provides declarative component such as 
+
+   <browserRouter>,<Routes> and <Route> to define in App component
+
+   -Steps setup URL for component using react dom library.
+     1.React "App" should be child component of "BrowserRouter" component
+     2.All component need to setup path/url should inside "Routes" component,it should define in App component
+     3. inorder to setup path for a component use "Route" component
+        -Syntax :  <Route path='/url' element={<componentSelector/>}
+     Navigation Link : creted with <Link> or NavLink> which prevent full page refresing and maintain client side performance   
+
+23. Axios : is a promise-based HTTP client for JavaScript, which is used to make HTTP requests to fetch or send data to a server.
+   It simplifies the process of handling requests by providing a cleaner API, better error handling, and support for features like request/response interceptors, cancellation, and more. 
+
+   Axios interceptors : are powerful functions that intercept HTTP requests or responses before they are handled by
+    .then() or .catch().
+    1. Request interceptors : Run before request is sent to server
+    2. Response interceptors : Run before response reaches application.
+
+24. Data sharing techniques
+    -State Lifting : state will be lifted to a common parent so parent share data using props between child components.
+
+25. Props Drilling :props drilling happens when you pass data from a parent component to a
+    deeply nestedr child components through multiple intermediate components.    
+    -problems:
+           -Unnecessary dependencies
+           -reduce reusability
+           -make code hard to maintain
+           -difficult to refactor component
+     -How avoiding prpos drilling
+            -Context Api (build-in)      
+            -State management libraries : Redux,Recoil,Zustand
+
+26. Higher Ordr Components (HOC) : A HOC is a function that takes a component and returns a new enhanced component  
+
+27. Redux is a JavaScript library used for predictable and maintainable global state management.
+
+      Core Concepts
+    1.Store
+        A single source of truth that holds the entire application state.
+    2. Action
+       An object that describes what happened.
+    3.Reducer
+        A function that determines how the state changes based on the action.
+    4.Dispatch
+        Used to send actions to the reducer.
+
+       - Workflow
+           User Action → Dispatch → Reducer → Store Update → UI Re-render
+
+    - Packages Installed
+           1. React-Redux
+              Official React bindings for Redux: npm install react-redux
+              -provider: Makes Redux store available to all components in your app.
+              -useSelector hook : used to select reducer from store to component.
+              -useDispatch hook : used to dispatch action from component , it returns a function
+                                  it can be used to dispatch action.
+               
+           2. Redux Toolkit
+               Official, recommended toolset for efficient Redux development
+               Provides built-in utilities and simplifies setup
+               npm install @reduxjs/toolkit
+
+            - configureStore() → Used to create the store
+            - createAsyncThunk: accepts an action type string and a function that returns a promise,
+                               and generates a thunk that dispatches pending/fulfilled/rejected 
+                               action types based on that promise
+            - createSlice(): accepts an object of reducer functions, a slice name, and an initial state value,
+                             and automatically generates a slice reducer with corresponding action creators and action types.                  
+  - Steps to Implement Redux in React App
+               1.Install required packages:
+                npm install @reduxjs/toolkit react-redux
+               2. Create a redux folder inside src
+                   -create store.js file for globel redux store and defne logic to create redux store.
+
+
+
+
+
+ -------------------------------------
+            GIT & Github
+ ---------------------------------------
+
+ 1. Git:  Used to control version of a code.
+ 2. GIt Commands:
+        - git status: uses to check status of git inside folder.
+        - git init: used to create/initiate git respository in a folder.
+        - git add . : used to track all untracked files to git
+        - git commit -m "message" : used to store / save tracked files to git.
+        - git remote add origin url-of-github-repository :  to initially link github repository with git repository
+        - git push origin master : used to push git code to github origin master.
+
+      
